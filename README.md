@@ -55,7 +55,8 @@ These are course case studies that use provided datasets, not client engagements
 | [Data Visualization in Power BI](power-bi/kloeppel-data-visualization-in-power-bi.pdf) | DataCamp | October 13, 2026 |
 | [Data Storytelling](adobe/kloeppel-adobe-data-storytelling-badge.png) | Adobe Creative Skills | November 5, 2026 |
 | [Product Pitch](adobe/kloeppel-adobe-product-pitch-badge.png) | Adobe Creative Skills | November 16, 2026 |
-| [AI Fluency for Creative Work](ai/kloeppel-ai-fluency-for-creative-work.pdf) | Anthropic | Fall 2026 |
+| [AI Fluency: Framework & Foundations](ai/kloeppel-ai-fluency-framework-foundations.pdf) | Anthropic | July 13, 2026 |
+| [AI Fluency for Creative Work](ai/kloeppel-ai-fluency-for-creative-work.pdf) | Anthropic | September 7, 2026 |
 
 [Power BI training story on Tableau Public](https://public.tableau.com/app/profile/sadie.kloeppel/viz/PowerBITrainingCertificates_17907431344680/PowerBIStory)
 

@@ -13,4 +13,5 @@ I use AI to critique dashboards, troubleshoot calculations, and edit. I don't re
 
 ## In this folder
 
+- [AI Fluency: Framework & Foundations](kloeppel-ai-fluency-framework-foundations.pdf), Anthropic, completed July 13, 2026. A course on the 4D framework: Delegation, Description, Discernment, and Diligence. It shapes how I work with AI: I decide what to delegate, describe the task clearly, check what comes back, and disclose where I used it.
 - [AI Fluency for Creative Work](kloeppel-ai-fluency-for-creative-work.pdf), Anthropic. A completed course on using AI in creative projects. It shows that I have trained in working with AI, and the table above shows where I have applied it.
